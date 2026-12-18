@@ -50,7 +50,8 @@
   `;const e=document.querySelector("#countdown");f.push(window.setTimeout(()=>{e.textContent="3"},3e3)),f.push(window.setTimeout(()=>{e.textContent="2"},4500)),f.push(window.setTimeout(()=>{e.textContent="1"},6e3)),f.push(window.setTimeout(()=>{var t;e.textContent="",(t=document.querySelector("#game-start"))==null||t.classList.add("fade-to-black")},7500)),f.push(window.setTimeout(()=>{l=_(),m="game",M()},9e3))}function _(){const e=["You",...u],t=document.documentElement.clientWidth;return e.map((a,i)=>({name:a,x:(t-$)*((i+1)/(e.length+1)),velocity:0,strength:A,aiDirection:0,nextAiChange:0,bounceDirection:0,bounceTimeRemaining:0}))}function ee(){var t;x.innerHTML=`
     <main class="screen game-screen">
       <header class="game-header">
-        <h1>D Battle Royale Arena</h1>
+        <h1>D Battle Royale</h1>
+        <h2 class="arena-label">Arena</h2>
       </header>
       <div class="game-track" id="game-track" role="img" aria-label="Battle arena track"></div>
       <section class="scoreboard" aria-label="Player scoreboard">
