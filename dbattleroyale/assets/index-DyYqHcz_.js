@@ -37,8 +37,7 @@
         <div class="countdown" id="countdown" aria-live="assertive"></div>
         <div class="game-title" id="game-title">
           <span>D</span>
-          <span>Battle</span>
-          <span>Royale</span>
+          <span class="game-title-subtitle">Battle Royale</span>
         </div>
       </div>
       <div class="versus-roster" aria-label="Players in the arena">
